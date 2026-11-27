@@ -12,6 +12,18 @@
     "version": "1.0.0"
   },
   {
+    "id": "node-red/change",
+    "name": "change",
+    "types": [
+      "change"
+    ],
+    "enabled": true,
+    "local": false,
+    "user": false,
+    "module": "node-red",
+    "version": "5.0.0"
+  },
+  {
     "id": "node-red/function",
     "name": "function",
     "types": [
