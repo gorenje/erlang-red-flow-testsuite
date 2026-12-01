@@ -1,0 +1,74 @@
+[
+  {
+    "id": "node-red/inject",
+    "name": "inject",
+    "types": [
+      "inject"
+    ],
+    "enabled": true,
+    "local": false,
+    "user": false,
+    "module": "node-red",
+    "version": "5.0.8"
+  },
+  {
+    "id": "@gregoriusrippenstein/node-red-contrib-uglifyjs/minifycss",
+    "name": "minifycss",
+    "types": [
+      "MinifyCSS"
+    ],
+    "enabled": true,
+    "local": true,
+    "user": false,
+    "module": "@gregoriusrippenstein/node-red-contrib-uglifyjs",
+    "version": "0.0.9"
+  },
+  {
+    "id": "node-red/template",
+    "name": "template",
+    "types": [
+      "template"
+    ],
+    "enabled": true,
+    "local": false,
+    "user": false,
+    "module": "node-red",
+    "version": "5.0.8"
+  },
+  {
+    "id": "@gregoriusrippenstein/node-red-contrib-uglifyjs/uglifyjs",
+    "name": "uglifyjs",
+    "types": [
+      "UglifyJS"
+    ],
+    "enabled": true,
+    "local": true,
+    "user": false,
+    "module": "@gregoriusrippenstein/node-red-contrib-uglifyjs",
+    "version": "0.0.9"
+  },
+  {
+    "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-failure",
+    "name": "ut-assert-failure",
+    "types": [
+      "ut-assert-failure"
+    ],
+    "enabled": true,
+    "local": true,
+    "user": false,
+    "module": "@gregoriusrippenstein/erlang-red-unittest",
+    "version": "0.21.12-rc2"
+  },
+  {
+    "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-values",
+    "name": "ut-assert-values",
+    "types": [
+      "ut-assert-values"
+    ],
+    "enabled": true,
+    "local": true,
+    "user": false,
+    "module": "@gregoriusrippenstein/erlang-red-unittest",
+    "version": "0.21.12-rc2"
+  }
+]
