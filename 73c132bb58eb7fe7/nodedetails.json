@@ -1,5 +1,17 @@
 [
   {
+    "id": "node-red/catch",
+    "name": "catch",
+    "types": [
+      "catch"
+    ],
+    "enabled": true,
+    "local": false,
+    "user": false,
+    "module": "node-red",
+    "version": "5.0.0"
+  },
+  {
     "id": "node-red/inject",
     "name": "inject",
     "types": [
@@ -9,7 +21,7 @@
     "local": false,
     "user": false,
     "module": "node-red",
-    "version": "5.0.8"
+    "version": "5.0.0"
   },
   {
     "id": "@gregoriusrippenstein/node-red-contrib-uglifyjs/minifycss",
@@ -21,7 +33,7 @@
     "local": true,
     "user": false,
     "module": "@gregoriusrippenstein/node-red-contrib-uglifyjs",
-    "version": "0.0.9"
+    "version": "4.7.173"
   },
   {
     "id": "node-red/template",
@@ -33,7 +45,7 @@
     "local": false,
     "user": false,
     "module": "node-red",
-    "version": "5.0.8"
+    "version": "5.0.0"
   },
   {
     "id": "@gregoriusrippenstein/node-red-contrib-uglifyjs/uglifyjs",
@@ -45,7 +57,7 @@
     "local": true,
     "user": false,
     "module": "@gregoriusrippenstein/node-red-contrib-uglifyjs",
-    "version": "0.0.9"
+    "version": "4.7.173"
   },
   {
     "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-failure",
@@ -57,7 +69,7 @@
     "local": true,
     "user": false,
     "module": "@gregoriusrippenstein/erlang-red-unittest",
-    "version": "0.21.12-rc2"
+    "version": "0.21.12"
   },
   {
     "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-values",
@@ -69,6 +81,6 @@
     "local": true,
     "user": false,
     "module": "@gregoriusrippenstein/erlang-red-unittest",
-    "version": "0.21.12-rc2"
+    "version": "0.21.12"
   }
 ]
