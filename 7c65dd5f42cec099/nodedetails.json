@@ -1,0 +1,62 @@
+[
+  {
+    "id": "node-red-node-base64/base64",
+    "name": "base64",
+    "types": [
+      "base64"
+    ],
+    "enabled": true,
+    "local": true,
+    "user": false,
+    "module": "node-red-node-base64",
+    "version": "1.0.0"
+  },
+  {
+    "id": "@gregoriusrippenstein/node-red-exec-with-pipe/execwithpipe",
+    "name": "execwithpipe",
+    "types": [
+      "execWithPipe"
+    ],
+    "enabled": true,
+    "local": true,
+    "user": false,
+    "module": "@gregoriusrippenstein/node-red-exec-with-pipe",
+    "version": "1.0.0"
+  },
+  {
+    "id": "node-red/inject",
+    "name": "inject",
+    "types": [
+      "inject"
+    ],
+    "enabled": true,
+    "local": false,
+    "user": false,
+    "module": "node-red",
+    "version": "5.0.0"
+  },
+  {
+    "id": "node-red/template",
+    "name": "template",
+    "types": [
+      "template"
+    ],
+    "enabled": true,
+    "local": false,
+    "user": false,
+    "module": "node-red",
+    "version": "5.0.0"
+  },
+  {
+    "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-values",
+    "name": "ut-assert-values",
+    "types": [
+      "ut-assert-values"
+    ],
+    "enabled": true,
+    "local": true,
+    "user": false,
+    "module": "@gregoriusrippenstein/erlang-red-unittest",
+    "version": "0.21.12"
+  }
+]
