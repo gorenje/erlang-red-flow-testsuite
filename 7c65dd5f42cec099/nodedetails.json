@@ -60,18 +60,6 @@
     "version": "0.21.12-rc3"
   },
   {
-    "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-success",
-    "name": "ut-assert-success",
-    "types": [
-      "ut-assert-success"
-    ],
-    "enabled": true,
-    "local": true,
-    "user": false,
-    "module": "@gregoriusrippenstein/erlang-red-unittest",
-    "version": "0.21.12-rc3"
-  },
-  {
     "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-values",
     "name": "ut-assert-values",
     "types": [
