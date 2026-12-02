@@ -25,15 +25,15 @@
   },
   {
     "enabled": true,
-    "id": "node-red/exec",
-    "local": false,
-    "module": "node-red",
-    "name": "exec",
+    "id": "@gregoriusrippenstein/node-red-exec-with-pipe/execwithpipe",
+    "local": true,
+    "module": "@gregoriusrippenstein/node-red-exec-with-pipe",
+    "name": "execwithpipe",
     "types": [
-      "exec"
+      "execWithPipe"
     ],
     "user": false,
-    "version": "5.0.8"
+    "version": "1.0.0"
   },
   {
     "enabled": true,
