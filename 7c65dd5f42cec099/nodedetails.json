@@ -12,18 +12,6 @@
     "version": "1.0.0"
   },
   {
-    "id": "node-red/debug",
-    "name": "debug",
-    "types": [
-      "debug"
-    ],
-    "enabled": true,
-    "local": false,
-    "user": false,
-    "module": "node-red",
-    "version": "5.0.0"
-  },
-  {
     "id": "@gregoriusrippenstein/node-red-exec-with-pipe/execwithpipe",
     "name": "execwithpipe",
     "types": [
