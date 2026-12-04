@@ -9,7 +9,20 @@
       "catch"
     ],
     "user": false,
-    "version": "4.0.9"
+    "version": "5.0.8"
+  },
+  {
+    "enabled": true,
+    "id": "node-red/file",
+    "local": false,
+    "module": "node-red",
+    "name": "file",
+    "types": [
+      "file",
+      "file in"
+    ],
+    "user": false,
+    "version": "5.0.8"
   },
   {
     "enabled": true,
@@ -21,7 +34,7 @@
       "inject"
     ],
     "user": false,
-    "version": "4.0.9"
+    "version": "5.0.8"
   },
   {
     "enabled": true,
@@ -33,7 +46,7 @@
       "ut-assert-failure"
     ],
     "user": false,
-    "version": "0.11.1"
+    "version": "0.21.12-rc7"
   },
   {
     "enabled": true,
@@ -45,6 +58,6 @@
       "ut-assert-success"
     ],
     "user": false,
-    "version": "0.11.1"
+    "version": "0.21.12-rc7"
   }
 ]
