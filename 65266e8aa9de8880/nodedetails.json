@@ -37,6 +37,18 @@
   },
   {
     "enabled": true,
+    "id": "node-red/junction",
+    "local": false,
+    "module": "node-red",
+    "name": "junction",
+    "types": [
+      "junction"
+    ],
+    "user": false,
+    "version": "5.0.8"
+  },
+  {
+    "enabled": true,
     "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-values",
     "local": true,
     "module": "@gregoriusrippenstein/erlang-red-unittest",
