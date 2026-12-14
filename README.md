@@ -4,7 +4,17 @@ A collection of unit-tests in flow form to ensure node compatibility between Nod
 
 These flows are designed to be executed using the orignal [Node-RED](https://nodered.org) and the Erlang version - [Erlang-Red](https://github.com/gorenje/erlang-red).
 
+## Using these tests
+
 These flows utilise the [erlang-red-unittest](https://github.com/gorenje/erlang-red-unittesting-nodes) nodes to ensure conformance and are also packaged with the unittest package as example flows.
+
+If you install the [unittest package](https://flows.nodered.org/node/@gregoriusrippenstein/erlang-red-unittest), then all tests will be available via the import dialog, under examples:
+
+![img](.images/import-export-dialog.png)
+
+Tests can also be loaded via the testing sidebar by clicking on the refresh button:
+
+![img](.images/testing-sidebar.png)
 
 ## How do these flows work?
 
