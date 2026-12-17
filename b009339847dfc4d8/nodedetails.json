@@ -24,6 +24,18 @@
     "version": "5.0.8"
   },
   {
+    "id": "node-red/template",
+    "name": "template",
+    "types": [
+      "template"
+    ],
+    "enabled": true,
+    "local": false,
+    "user": false,
+    "module": "node-red",
+    "version": "5.0.8"
+  },
+  {
     "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-values",
     "name": "ut-assert-values",
     "types": [
