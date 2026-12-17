@@ -33,7 +33,7 @@
     "local": true,
     "user": false,
     "module": "@gregoriusrippenstein/erlang-red-unittest",
-    "version": "0.21.14"
+    "version": "0.21.15-rc2"
   },
   {
     "id": "node-red/XML",
