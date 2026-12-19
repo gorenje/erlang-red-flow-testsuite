@@ -37,6 +37,31 @@
   },
   {
     "enabled": true,
+    "id": "node-red/split",
+    "local": false,
+    "module": "node-red",
+    "name": "split",
+    "types": [
+      "split",
+      "join"
+    ],
+    "user": false,
+    "version": "5.0.8"
+  },
+  {
+    "enabled": true,
+    "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-success",
+    "local": true,
+    "module": "@gregoriusrippenstein/erlang-red-unittest",
+    "name": "ut-assert-success",
+    "types": [
+      "ut-assert-success"
+    ],
+    "user": false,
+    "version": "0.21.15"
+  },
+  {
+    "enabled": true,
     "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-values",
     "local": true,
     "module": "@gregoriusrippenstein/erlang-red-unittest",
