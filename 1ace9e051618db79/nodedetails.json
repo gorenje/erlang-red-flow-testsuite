@@ -1,38 +1,26 @@
 [
   {
+    "enabled": true,
     "id": "node-red/inject",
+    "local": false,
+    "module": "node-red",
     "name": "inject",
     "types": [
       "inject"
     ],
-    "enabled": true,
-    "local": false,
     "user": false,
-    "module": "node-red",
-    "version": "5.0.0"
+    "version": "5.0.8"
   },
   {
-    "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-success",
-    "name": "ut-assert-success",
-    "types": [
-      "ut-assert-success"
-    ],
     "enabled": true,
+    "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-failure",
     "local": true,
-    "user": false,
     "module": "@gregoriusrippenstein/erlang-red-unittest",
-    "version": "3.3.856"
-  },
-  {
-    "id": "@gregoriusrippenstein/erlang-red-unittest/ut-assert-values",
-    "name": "ut-assert-values",
+    "name": "ut-assert-failure",
     "types": [
-      "ut-assert-values"
+      "ut-assert-failure"
     ],
-    "enabled": true,
-    "local": true,
     "user": false,
-    "module": "@gregoriusrippenstein/erlang-red-unittest",
-    "version": "3.3.856"
+    "version": "0.21.16-rc5"
   }
 ]
